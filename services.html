@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .skills-images {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .skills-images img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card img,
+        .schedule-image {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h1>My Projects</h1>
+
+        <p>Here are some projects I have been working on and developing.</p>
+
+        <!-- Image 7 and Image 8 -->
+        <section class="skills-images">
+            <img src="images/image7.png" alt="Project Image 7">
+            <img src="images/image8.png" alt="Project Image 8">
+        </section>
+
+        <section class="cards">
+
+            <!-- HTML -->
+            <article class="card">
+                <h2>HTML</h2>
+                <p>Creating simple and organized web pages.</p>
+            </article>
+
+            <!-- CSS with Image 9 -->
+            <article class="card">
+                <img src="images/image9.png" alt="CSS Project">
+                <h2>CSS</h2>
+                <p>Styling websites with colors, layouts, and designs.</p>
+            </article>
+
+            <!-- Communication with Image 10 -->
+            <article class="card">
+                <img src="images/image10.png" alt="Communication Project">
+                <h2>Communication</h2>
+                <p>Sharing ideas and working with other people.</p>
+            </article>
+
+        </section>
+
+        <!-- Image 11 above Learning Schedule -->
+        <img src="images/image11.png" alt="Project Image 11" class="schedule-image">
+
+        <h2>My Learning Schedule</h2>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Focus</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Page Structure</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Website Design</td>
+            </tr>
+            <tr>
+                <td>Communication</td>
+                <td>Teamwork</td>
+            </tr>
+        </table>
+
+    </main>
+</body>
+</html>
